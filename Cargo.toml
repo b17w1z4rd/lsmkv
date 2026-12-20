@@ -1,0 +1,12 @@
+[package]
+name = "lsmkv"
+version = "0.1.0"
+edition = "2021"
+description = "A log-structured merge-tree storage engine: WAL, memtable, SSTables, bloom filters, compaction"
+license = "MIT"
+repository = "https://github.com/b17w1z4rd/lsmkv"
+
+[dependencies]
+
+[profile.release]
+debug = true
